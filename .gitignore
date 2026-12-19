@@ -1,0 +1,9 @@
+*.csv
+dataset/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+jupyter-env/
+venv/
+.env
